@@ -1,0 +1,11 @@
+name: UpgradeSMP
+version: 1.0.0
+main: de.upgradesmp.UpgradeSMP
+api-version: '1.21.11'
+commands:
+  lvl: { description: Skill-Menü öffnen }
+  ability: { description: Zeigt deine Fähigkeit }
+  usmp: { description: UpgradeSMP Admin, permission: upgradesmp.admin }
+permissions:
+  upgradesmp.admin: { default: op }
+  upgradesmp.bypass: { default: false }

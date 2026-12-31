@@ -1,0 +1,12 @@
+# zufall = Item lost eine neue Fähigkeit aus | auswahl = Spieler wählt selbst
+reroll-mode: auswahl
+# Sekunden, in denen derselbe Spieler keinen zweiten Punkt bringt (Anti-Farming, 0 = aus)
+same-victim-cooldown: 0
+resource-pack:
+  url: ""     # Direktlink zur ZIP (leer = nicht automatisch senden)
+  sha1: ""
+enchant-limits: {}
+item-limits: {}
+banned-items: []
+# 9 Felder der Werkbank (oben links -> unten rechts), "" = leer
+recipe: ["", DIAMOND_BLOCK, "", DIAMOND_BLOCK, NETHER_STAR, DIAMOND_BLOCK, "", DIAMOND_BLOCK, ""]
